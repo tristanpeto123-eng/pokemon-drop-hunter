@@ -2,20 +2,20 @@
   "chaos-30th-celebration-etb": {
     "first_seen_at": "2026-11-07T01:00:23.888129+00:00",
     "known_stock": false,
-    "last_checked_at": "2026-12-11T21:02:01.327704+00:00",
+    "last_checked_at": "2026-12-12T10:57:21.761583+00:00",
     "latest_reason": "robots.txt disallows/unavailable",
     "latest_signal": "ACCESS_RESTRICTED",
     "negative_checks": 68,
     "positive_checks": 0
   },
   "gameon-30th-celebration-etb": {
-    "last_checked_at": "2026-12-11T21:02:01.327704+00:00",
+    "last_checked_at": "2026-12-12T10:57:21.761583+00:00",
     "latest_reason": "Verification/invitation gate detected",
     "latest_signal": "ACCESS_RESTRICTED",
     "positive_checks": 0
   },
   "smyths-30th-celebration-etb": {
-    "last_checked_at": "2026-12-11T21:02:01.327704+00:00",
+    "last_checked_at": "2026-12-12T10:57:21.761583+00:00",
     "latest_reason": "No reliable product-level stock signal",
     "latest_signal": "UNKNOWN",
     "positive_checks": 0
